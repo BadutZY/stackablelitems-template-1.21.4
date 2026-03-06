@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "stackable-items",
+	"version": "${version}",
+	"name": "Stackable Items",
+	"description": "Make items stackable up to 64",
+	"authors": [
+		"BadutZY"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/user/BadutZY"
+	},
+	"license": "MIT",
+	"icon": "assets/stackablelitems/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.stackable.StackableTotem"
+		],
+		"fabric-datagen": [
+			"com.example.stackable.StackablelItemsDataGenerator"
+		]
+	},
+	"mixins": [
+		"stackable_items.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
